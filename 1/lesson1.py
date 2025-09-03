@@ -2,7 +2,7 @@ print ("hello world")
 print ("luka lanchava")
 from turtle import *
 #let's paint a house
-width(4) #give with to pencil
+width(4) #give width to pencil
 speed(7) #it is so lazy i should make it faster
 color("brown") #yeah it is boring color but...
 #ok now i have to paint it
